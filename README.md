@@ -54,6 +54,8 @@ requirements.txt
 
 ```bash
 cd "Book Management"
+cd frontend
+npm.cmd run dev
 ```
 
 ### 2. Create & Activate Virtual Environment
